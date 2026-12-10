@@ -1047,8 +1047,6 @@
                         <h4>Corte y Grabado Láser</h4>
                         <span>Ver imagen ampliada</span>
                     </div>
-                </div>       
-                    </div>
                 </div>
                 <div class="gallery-item reveal" data-img="1.jpg" data-title="Producción Integral" data-sub="Diseño y Fabricación Propia">
                     <img src="1.jpg" alt="Proyecto Destacado PUBLI-GRAF">
