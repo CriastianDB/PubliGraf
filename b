@@ -1039,11 +1039,11 @@
                     <div class="gallery-overlay">
                         <h4>Corte y Grabado Láser</h4>
                         <span>Ver imagen ampliada</span>
-                 <div class="gallery-item reveal" data-img="7.jpg" data-title="base mdf" data-sub="Diseño Personalizado">
-                    <img src="7.jpg" alt="cartel Neon">
+                 <div class="gallery-item reveal" data-img="7.jpg" data-title="Corte y Grabado Láser" data-sub="Calado y Grabado Detallado">
+                    <img src="6.jpg" alt="Proyecto Corte y Grabado Láser">
                     <div class="gallery-overlay">
-                        <h4>Cartel Neon base mdf</h4>
-                        <span>Ver imagen ampliada</span> 
+                        <h4>Corte y Grabado Láser</h4>
+                        <span>Ver imagen ampliada</span>
                     </div>
                 </div>       
                     </div>
