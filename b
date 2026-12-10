@@ -1039,6 +1039,13 @@
                     <div class="gallery-overlay">
                         <h4>Corte y Grabado Láser</h4>
                         <span>Ver imagen ampliada</span>
+                 <div class="gallery-item reveal" data-img="7.jpg" data-title="base mdf" data-sub="Diseño Personalizado">
+                    <img src="7.jpg" alt="cartel Neon">
+                    <div class="gallery-overlay">
+                        <h4>Cartel Neon base mdf</h4>
+                        <span>Ver imagen ampliada</span> 
+                    </div>
+                </div>       
                     </div>
                 </div>
                 <div class="gallery-item reveal" data-img="1.jpg" data-title="Producción Integral" data-sub="Diseño y Fabricación Propia">
